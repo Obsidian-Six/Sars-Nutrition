@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.kemin-tracking {
+  letter-spacing: -0.02em;
+}
+
+.kemin-uppercase-wide {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Adjust this value based on your sticky header height */
+  scroll-padding-top: 80px; 
+}
+
+/* Fix for the bottom 'sticking' issue in the screenshot */
+/* Ensure contact section flows naturally (no flex forcing layout) */
+#contact {
+  margin: 0;
+  padding-bottom: 2rem;
+}
+
+/* Force a single site-wide sans font to match the About page */
+/* This overrides per-component arbitrary font classes so the site is consistent */
+:root, html, body, .font-sans, [class*="font-['Inter'"], [class*="font-['Montserrat'"] {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+/* Disable italics globally (user preference: no italic anywhere) */
+* {
+  font-style: normal !important;
+}
